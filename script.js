@@ -2,7 +2,7 @@ onload = () => {
   const c = setTimeout(() => {
     document.body.classList.remove("not-loaded");
 
-    const titles = ('I LOVE YOU ALWAYSSS').split('')
+    const titles = ('HAPPY BIRTHDAY ASHURI!').split('')
     const titleElement = document.getElementById('title');
     let index = 0;
 
